@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffc2d9,
+        #ffe4ef
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+    overflow-x: hidden;
+}
+
+/* Hiasan hati */
+
+.hearts {
+    position: fixed;
+    top: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    letter-spacing: 15px;
+    animation: heartFloat 3s infinite alternate;
+}
+
+@keyframes heartFloat {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(15px);
+    }
+}
+
+/* Kartu utama */
+
+.birthday-card {
+    width: 100%;
+    max-width: 450px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    padding: 35px 25px;
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(255, 100, 160, 0.25);
+
+    border: 3px solid white;
+
+    animation: muncul 1s ease;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.badge {
+    display: inline-block;
+
+    background: #ffe1ed;
+    color: #d63384;
+
+    padding: 10px 20px;
+    border-radius: 50px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #e75480;
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #b84a75;
+    font-size: 22px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin: 15px 0 25px;
+    line-height: 1.7;
+}
+
+/* Foto */
+
+.photo-frame {
+    width: 210px;
+    height: 250px;
+
+    margin: auto;
+    position: relative;
+
+    padding: 8px;
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 20px #f6b5cf;
+
+    transform: rotate(-3deg);
+
+    transition: 0.3s;
+}
+
+.photo-frame:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.photo-decoration {
+    position: absolute;
+    bottom: -15px;
+    right: -15px;
+
+    font-size: 40px;
+}
+
+/* Tombol upload */
+
+.upload-btn {
+    display: inline-block;
+
+    background: #fff0f6;
+    color: #d63384;
+
+    padding: 12px 20px;
+    margin: 25px 0;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.upload-btn:hover {
+    background: #ffd6e7;
+    transform: scale(1.05);
+}
+
+.age {
+    color: #d63384;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Tombol */
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    margin-top: 12px;
+
+    transition: 0.3s;
+}
+
+.main-btn {
+    background: linear-gradient(
+        45deg,
+        #ff69a6,
+        #ff8fc7
+    );
+
+    color: white;
+
+    box-shadow: 0 5px 15px #ffc0d8;
+}
+
+.second-btn {
+    background: #ffe1ed;
+    color: #d63384;
+}
+
+.music-btn {
+    background: #fce7f3;
+    color: #a83268;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+/* Pesan ulang tahun */
+
+.message {
+    background: #fff0f6;
+
+    padding: 20px;
+    margin-top: 20px;
+
+    border-radius: 20px;
+
+    color: #8b4566;
+    line-height: 1.8;
+
+    animation: muncul 0.7s ease;
+}
+
+.message h3 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.message p {
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Confetti */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+
+    font-size: 25px;
+
+    pointer-events: none;
+
+    animation: jatuh 4s linear forwards;
+}
+
+@keyframes jatuh {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+
+footer {
+    margin-top: 25px;
+
+    color: #c46a91;
+    font-size: 12px;
+}
+
+/* Tampilan HP */
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .birthday-card {
+        padding: 30px 20px;
+    }
+}
